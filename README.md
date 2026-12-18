@@ -11,7 +11,6 @@
   - REST APIs with **Java & Spring Boot**
   - Databases with **PostgreSQL**
 - ✔️ Always ready to learn something new
-- ⚽🏀 Outside tech: sports, 🎵 music, and 📖 books
 - 📫 Reach me at: [davidhome365@gmail.com](mailto:davidhome365@gmail.com)
 
 <br>
